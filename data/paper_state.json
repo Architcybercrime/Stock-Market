@@ -4885,21 +4885,25 @@
     [
       "2026-12-07T10:35:03.542307+00:00",
       "1033924.922410122429876"
+    ],
+    [
+      "2026-12-08T00:26:04.281846+00:00",
+      "NaN"
     ]
   ],
   "updated_at": "2026-12-03T12:54:10.763731+00:00",
   "last_prices": {
-    "ASIANPAINT.NS": 2553.0,
-    "BAJAJFINSV.NS": 1799.199951171875,
-    "BAJFINANCE.NS": 1087.9000244140625,
-    "BANKBEES.NS": 664.0399780273438,
-    "BHARTIARTL.NS": 2055.0,
-    "DRREDDY.NS": 1437.0,
-    "HCLTECH.NS": 1512.0,
-    "ICICIBANK.NS": 1652.199951171875,
-    "KOTAKBANK.NS": 522.4000244140625,
-    "LT.NS": 4150.0,
-    "NIFTYBEES.NS": 295.1000061035156
+    "ASIANPAINT.NS": NaN,
+    "BAJAJFINSV.NS": NaN,
+    "BAJFINANCE.NS": NaN,
+    "BANKBEES.NS": NaN,
+    "BHARTIARTL.NS": NaN,
+    "DRREDDY.NS": NaN,
+    "HCLTECH.NS": NaN,
+    "ICICIBANK.NS": NaN,
+    "KOTAKBANK.NS": NaN,
+    "LT.NS": NaN,
+    "NIFTYBEES.NS": NaN
   },
   "benchmark_symbol": "^NSEI",
   "benchmark_history": [
@@ -4934,9 +4938,13 @@
     [
       "2026-12-07T10:35:03.542307+00:00",
       "25921.1992"
+    ],
+    [
+      "2026-12-08T00:26:04.281846+00:00",
+      "25698.9004"
     ]
   ],
-  "mark_to_market_equity": 1033924.9224101225,
+  "mark_to_market_equity": NaN,
   "currency": "INR",
-  "snapshot_at": "2026-12-07T10:35:03.542307+00:00"
+  "snapshot_at": "2026-12-08T00:26:04.281846+00:00"
 }
