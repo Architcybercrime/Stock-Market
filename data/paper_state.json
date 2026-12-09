@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "222008.476035455144131",
+  "cash": "151278.446728262018531",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -12,7 +12,8 @@
     "ASIANPAINT.NS": "33",
     "BHARTIARTL.NS": "39",
     "DRREDDY.NS": "60",
-    "BANKBEES.NS": "125"
+    "BANKBEES.NS": "125",
+    "M&M.NS": "21"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -24,7 +25,8 @@
     "ASIANPAINT.NS": "2277.2277",
     "BHARTIARTL.NS": "2102.71025",
     "DRREDDY.NS": "1367.0366900000001",
-    "BANKBEES.NS": "653.945388"
+    "BANKBEES.NS": "653.945388",
+    "M&M.NS": "3366.3366"
   },
   "realized_pnl": "-42405.06883831708498800000000",
   "orders": [
@@ -1863,6 +1865,23 @@
       "fee": "86.2721511660756",
       "reject_reason": null,
       "created_at": "2026-12-09T17:49:51.505195+00:00"
+    },
+    {
+      "id": "b143f7b8-9a15-4b8b-9178-bff18d1b50be",
+      "client_order_id": "sm-746aab99974f",
+      "strategy": "daemon",
+      "symbol": "M&M.NS",
+      "side": "buy",
+      "qty": "21",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "21",
+      "avg_fill_price": "3366.3366",
+      "fee": "36.9607071931256",
+      "reject_reason": null,
+      "created_at": "2026-12-09T22:45:45.770855+00:00"
     }
   ],
   "fills": [
@@ -3053,6 +3072,17 @@
       "fee": "86.2721511660756",
       "venue": "local_paper",
       "ts": "2026-12-09T17:49:51.505764+00:00"
+    },
+    {
+      "id": "e8eac720-86ea-4b63-8325-82b6216d3411",
+      "order_id": "b143f7b8-9a15-4b8b-9178-bff18d1b50be",
+      "symbol": "M&M.NS",
+      "side": "buy",
+      "qty": "21",
+      "price": "3366.3366",
+      "fee": "36.9607071931256",
+      "venue": "local_paper",
+      "ts": "2026-12-09T22:45:45.771798+00:00"
     }
   ],
   "equity_history": [
@@ -5091,7 +5121,11 @@
     [
       "2026-12-09T17:49:51.509226+00:00",
       "1039084.0760354551"
+    ],
+    [
+      "2026-12-09T22:45:45.778681+00:00",
+      "1039040.046728262"
     ]
   ],
-  "updated_at": "2026-12-09T17:49:51.509244+00:00"
+  "updated_at": "2026-12-09T22:45:45.778713+00:00"
 }
