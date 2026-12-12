@@ -5237,7 +5237,37 @@
     [
       "2026-12-11T20:42:40.366755+00:00",
       "1040503.9400735295"
+    ],
+    [
+      "2026-12-12T04:03:34.081948+00:00",
+      "NaN"
     ]
   ],
-  "updated_at": "2026-12-11T20:42:40.366771+00:00"
+  "updated_at": "2026-12-11T20:42:40.366771+00:00",
+  "last_prices": {
+    "ASIANPAINT.NS": NaN,
+    "BAJAJFINSV.NS": NaN,
+    "BAJFINANCE.NS": NaN,
+    "BANKBEES.NS": NaN,
+    "BHARTIARTL.NS": NaN,
+    "DRREDDY.NS": NaN,
+    "HCLTECH.NS": NaN,
+    "ICICIBANK.NS": NaN,
+    "KOTAKBANK.NS": NaN,
+    "LT.NS": NaN,
+    "M&M.NS": NaN,
+    "NIFTYBEES.NS": NaN,
+    "TCS.NS": NaN,
+    "ULTRACEMCO.NS": NaN
+  },
+  "benchmark_symbol": "^NSEI",
+  "benchmark_history": [
+    [
+      "2026-12-12T04:03:34.081948+00:00",
+      "25921.8008"
+    ]
+  ],
+  "mark_to_market_equity": NaN,
+  "currency": "INR",
+  "snapshot_at": "2026-12-12T04:03:34.081948+00:00"
 }
