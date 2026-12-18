@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "122448.733946459456548",
+  "cash": "67021.114104264013355",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -14,7 +14,8 @@
     "DRREDDY.NS": "43",
     "BANKBEES.NS": "125",
     "ULTRACEMCO.NS": "5",
-    "HCLTECH.NS": "42"
+    "HCLTECH.NS": "42",
+    "M&M.NS": "16"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -28,7 +29,8 @@
     "DRREDDY.NS": "1367.0366900000001",
     "BANKBEES.NS": "653.945388",
     "ULTRACEMCO.NS": "12051.205",
-    "HCLTECH.NS": "1433.64335"
+    "HCLTECH.NS": "1433.64335",
+    "M&M.NS": "3462.3462"
   },
   "realized_pnl": "-44536.20084260743293800000000",
   "orders": [
@@ -2105,6 +2107,23 @@
       "fee": "16.8800303521476",
       "reject_reason": null,
       "created_at": "2026-12-18T14:18:27.139134+00:00"
+    },
+    {
+      "id": "800238b2-1123-40f5-87a7-45ef61142006",
+      "client_order_id": "sm-6b4f2863d87d",
+      "strategy": "daemon",
+      "symbol": "M&M.NS",
+      "side": "buy",
+      "qty": "16",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "16",
+      "avg_fill_price": "3462.3462",
+      "fee": "30.080642195443193",
+      "reject_reason": null,
+      "created_at": "2026-12-18T16:33:12.298337+00:00"
     }
   ],
   "fills": [
@@ -3449,6 +3468,17 @@
       "fee": "16.8800303521476",
       "venue": "local_paper",
       "ts": "2026-12-18T14:18:27.139676+00:00"
+    },
+    {
+      "id": "31ecf1ac-98f8-4844-bf49-046183f57fee",
+      "order_id": "800238b2-1123-40f5-87a7-45ef61142006",
+      "symbol": "M&M.NS",
+      "side": "buy",
+      "qty": "16",
+      "price": "3462.3462",
+      "fee": "30.080642195443193",
+      "venue": "local_paper",
+      "ts": "2026-12-18T16:33:12.299648+00:00"
     }
   ],
   "equity_history": [
@@ -5615,7 +5645,11 @@
     [
       "2026-12-18T14:18:27.142394+00:00",
       "1033975.7339464595"
+    ],
+    [
+      "2026-12-18T16:33:12.306661+00:00",
+      "1033940.1141042641"
     ]
   ],
-  "updated_at": "2026-12-18T14:18:27.142404+00:00"
+  "updated_at": "2026-12-18T16:33:12.306695+00:00"
 }
