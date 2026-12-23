@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "96130.191716799876971",
+  "cash": "42295.595610681396979",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -15,7 +15,8 @@
     "BANKBEES.NS": "125",
     "ULTRACEMCO.NS": "5",
     "HCLTECH.NS": "32",
-    "M&M.NS": "14"
+    "M&M.NS": "14",
+    "MARUTI.NS": "4"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -30,7 +31,8 @@
     "BANKBEES.NS": "653.945388",
     "ULTRACEMCO.NS": "12051.205",
     "HCLTECH.NS": "1433.64335",
-    "M&M.NS": "3462.3462"
+    "M&M.NS": "3462.3462",
+    "MARUTI.NS": "13451.345"
   },
   "realized_pnl": "-44872.72341807621116700000000",
   "orders": [
@@ -2209,6 +2211,23 @@
       "fee": "45.26784276299999",
       "reject_reason": null,
       "created_at": "2026-12-23T15:07:19.278011+00:00"
+    },
+    {
+      "id": "69641da3-6c88-4ca9-88b1-f4ab24f54e16",
+      "client_order_id": "sm-ec0356b328fb",
+      "strategy": "daemon",
+      "symbol": "MARUTI.NS",
+      "side": "buy",
+      "qty": "4",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "4",
+      "avg_fill_price": "13451.345",
+      "fee": "29.216106118479992",
+      "reject_reason": null,
+      "created_at": "2026-12-23T17:36:02.927121+00:00"
     }
   ],
   "fills": [
@@ -3619,6 +3638,17 @@
       "fee": "45.26784276299999",
       "venue": "local_paper",
       "ts": "2026-12-23T15:07:19.279060+00:00"
+    },
+    {
+      "id": "384526cb-ee12-41e7-a66e-728a36154582",
+      "order_id": "69641da3-6c88-4ca9-88b1-f4ab24f54e16",
+      "symbol": "MARUTI.NS",
+      "side": "buy",
+      "qty": "4",
+      "price": "13451.345",
+      "fee": "29.216106118479992",
+      "venue": "local_paper",
+      "ts": "2026-12-23T17:36:02.927829+00:00"
     }
   ],
   "equity_history": [
@@ -5849,7 +5879,11 @@
     [
       "2026-12-23T15:07:19.283275+00:00",
       "1023104.2417167999"
+    ],
+    [
+      "2026-12-23T17:36:02.932792+00:00",
+      "1023069.6456106814"
     ]
   ],
-  "updated_at": "2026-12-23T15:07:19.283304+00:00"
+  "updated_at": "2026-12-23T17:36:02.932822+00:00"
 }
