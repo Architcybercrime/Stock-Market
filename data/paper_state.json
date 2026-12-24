@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "119308.9140226605409694",
+  "cash": "47484.5685331672529744",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -15,7 +15,8 @@
     "ULTRACEMCO.NS": "5",
     "HCLTECH.NS": "26",
     "M&M.NS": "16",
-    "MARUTI.NS": "4"
+    "MARUTI.NS": "4",
+    "BHARTIARTL.NS": "37"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -30,7 +31,8 @@
     "ULTRACEMCO.NS": "12051.205",
     "HCLTECH.NS": "1433.64335",
     "M&M.NS": "3459.84595",
-    "MARUTI.NS": "13451.345"
+    "MARUTI.NS": "13451.345",
+    "BHARTIARTL.NS": "1940.194"
   },
   "realized_pnl": "-51578.53809783462077700000000",
   "orders": [
@@ -2277,6 +2279,23 @@
       "fee": "3.7383582624463996",
       "reject_reason": null,
       "created_at": "2026-12-24T15:04:47.412988+00:00"
+    },
+    {
+      "id": "ae508f0e-9f20-4841-9dd7-f6afae8688d0",
+      "client_order_id": "sm-8b81dc1d0170",
+      "strategy": "daemon",
+      "symbol": "BHARTIARTL.NS",
+      "side": "buy",
+      "qty": "37",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "37",
+      "avg_fill_price": "1940.194",
+      "fee": "37.167489493287995",
+      "reject_reason": null,
+      "created_at": "2026-12-24T17:29:09.019820+00:00"
     }
   ],
   "fills": [
@@ -3731,6 +3750,17 @@
       "fee": "3.7383582624463996",
       "venue": "local_paper",
       "ts": "2026-12-24T15:04:47.413685+00:00"
+    },
+    {
+      "id": "d806b1a8-584d-4074-b632-7311b9feeb74",
+      "order_id": "ae508f0e-9f20-4841-9dd7-f6afae8688d0",
+      "symbol": "BHARTIARTL.NS",
+      "side": "buy",
+      "qty": "37",
+      "price": "1940.194",
+      "fee": "37.167489493287995",
+      "venue": "local_paper",
+      "ts": "2026-12-24T17:29:09.020928+00:00"
     }
   ],
   "equity_history": [
@@ -5985,7 +6015,11 @@
     [
       "2026-12-24T15:04:47.418828+00:00",
       "1012663.7640226606"
+    ],
+    [
+      "2026-12-24T17:29:09.030646+00:00",
+      "1012619.4185331672"
     ]
   ],
-  "updated_at": "2026-12-24T15:04:47.418845+00:00"
+  "updated_at": "2026-12-24T17:29:09.030675+00:00"
 }
