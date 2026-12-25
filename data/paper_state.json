@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "47484.5685331672529744",
+  "cash": "39115.1900604613985744",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -13,7 +13,7 @@
     "DRREDDY.NS": "37",
     "BANKBEES.NS": "125",
     "ULTRACEMCO.NS": "5",
-    "HCLTECH.NS": "26",
+    "HCLTECH.NS": "32",
     "M&M.NS": "16",
     "MARUTI.NS": "4",
     "BHARTIARTL.NS": "37"
@@ -29,7 +29,7 @@
     "DRREDDY.NS": "1367.0366900000001",
     "BANKBEES.NS": "653.945388",
     "ULTRACEMCO.NS": "12051.205",
-    "HCLTECH.NS": "1433.64335",
+    "HCLTECH.NS": "1426.236359375",
     "M&M.NS": "3459.84595",
     "MARUTI.NS": "13451.345",
     "BHARTIARTL.NS": "1940.194"
@@ -2296,6 +2296,23 @@
       "fee": "37.167489493287995",
       "reject_reason": null,
       "created_at": "2026-12-24T17:29:09.019820+00:00"
+    },
+    {
+      "id": "333e99f9-ee52-4668-b46c-bc310aa67f9b",
+      "client_order_id": "sm-e26c44b0a620",
+      "strategy": "daemon",
+      "symbol": "HCLTECH.NS",
+      "side": "buy",
+      "qty": "6",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "6",
+      "avg_fill_price": "1394.1394",
+      "fee": "4.5420727058544",
+      "reject_reason": null,
+      "created_at": "2026-12-25T15:04:46.128528+00:00"
     }
   ],
   "fills": [
@@ -3761,6 +3778,17 @@
       "fee": "37.167489493287995",
       "venue": "local_paper",
       "ts": "2026-12-24T17:29:09.020928+00:00"
+    },
+    {
+      "id": "f9c86a49-3b95-4752-9fc2-4ea99d9e3586",
+      "order_id": "333e99f9-ee52-4668-b46c-bc310aa67f9b",
+      "symbol": "HCLTECH.NS",
+      "side": "buy",
+      "qty": "6",
+      "price": "1394.1394",
+      "fee": "4.5420727058544",
+      "venue": "local_paper",
+      "ts": "2026-12-25T15:04:46.129524+00:00"
     }
   ],
   "equity_history": [
@@ -6027,38 +6055,11 @@
     [
       "2026-12-25T08:13:24.125190+00:00",
       "NaN"
-    ]
-  ],
-  "updated_at": "2026-12-24T17:29:09.030675+00:00",
-  "last_prices": {
-    "ASIANPAINT.NS": 2470.0,
-    "BAJAJFINSV.NS": 1823.699951171875,
-    "BAJFINANCE.NS": 1075.0,
-    "BANKBEES.NS": NaN,
-    "BHARTIARTL.NS": 1940.0,
-    "DRREDDY.NS": 1329.5,
-    "HCLTECH.NS": 1394.0,
-    "ICICIBANK.NS": 1630.0,
-    "KOTAKBANK.NS": 510.0,
-    "LT.NS": 4220.0,
-    "M&M.NS": 3442.0,
-    "MARUTI.NS": 13231.0,
-    "NIFTYBEES.NS": NaN,
-    "TCS.NS": 2474.89990234375,
-    "ULTRACEMCO.NS": 11797.0
-  },
-  "benchmark_symbol": "^NSEI",
-  "benchmark_history": [
-    [
-      "2026-12-24T17:37:45.026410+00:00",
-      "25280.4004"
     ],
     [
-      "2026-12-25T08:13:24.125190+00:00",
-      "25280.4004"
+      "2026-12-25T15:04:46.137986+00:00",
+      "1012614.0400604614"
     ]
   ],
-  "mark_to_market_equity": NaN,
-  "currency": "INR",
-  "snapshot_at": "2026-12-25T08:13:24.125190+00:00"
+  "updated_at": "2026-12-25T15:04:46.138013+00:00"
 }
