@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "131930.9223123040667974",
+  "cash": "72714.2674958441582374",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -11,11 +11,12 @@
     "LT.NS": "14",
     "ASIANPAINT.NS": "33",
     "BANKBEES.NS": "125",
-    "ULTRACEMCO.NS": "5",
+    "ULTRACEMCO.NS": "6",
     "HCLTECH.NS": "32",
     "M&M.NS": "16",
     "MARUTI.NS": "3",
-    "BHARTIARTL.NS": "37"
+    "BHARTIARTL.NS": "37",
+    "TCS.NS": "19"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -26,11 +27,12 @@
     "LT.NS": "3627.46271",
     "ASIANPAINT.NS": "2277.2277",
     "BANKBEES.NS": "653.945388",
-    "ULTRACEMCO.NS": "12051.205",
+    "ULTRACEMCO.NS": "12013.36788333333333333333333",
     "HCLTECH.NS": "1426.236359375",
     "M&M.NS": "3459.84595",
     "MARUTI.NS": "13451.345",
-    "BHARTIARTL.NS": "1940.194"
+    "BHARTIARTL.NS": "1940.194",
+    "TCS.NS": "2492.64924"
   },
   "realized_pnl": "-48186.74734599195625400000000",
   "orders": [
@@ -2362,6 +2364,40 @@
       "fee": "18.316065610259997",
       "reject_reason": null,
       "created_at": "2026-12-28T12:59:28.949650+00:00"
+    },
+    {
+      "id": "88143938-27c9-423d-ac3c-a7f39d1ba630",
+      "client_order_id": "sm-281eaec5bcaf",
+      "strategy": "daemon",
+      "symbol": "ULTRACEMCO.NS",
+      "side": "buy",
+      "qty": "1",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "1",
+      "avg_fill_price": "11824.1823",
+      "fee": "6.4204836921708",
+      "reject_reason": null,
+      "created_at": "2026-12-28T18:06:59.029626+00:00"
+    },
+    {
+      "id": "09214439-832c-4ff4-a6ed-78b60dc6f009",
+      "client_order_id": "sm-bda237ac1719",
+      "strategy": "daemon",
+      "symbol": "TCS.NS",
+      "side": "buy",
+      "qty": "19",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "19",
+      "avg_fill_price": "2492.64924",
+      "fee": "25.71647276773776",
+      "reject_reason": null,
+      "created_at": "2026-12-28T18:06:59.041995+00:00"
     }
   ],
   "fills": [
@@ -3871,6 +3907,28 @@
       "fee": "18.316065610259997",
       "venue": "local_paper",
       "ts": "2026-12-28T12:59:28.950178+00:00"
+    },
+    {
+      "id": "d95c9d3d-fb97-4900-bcf1-118bd4c81075",
+      "order_id": "88143938-27c9-423d-ac3c-a7f39d1ba630",
+      "symbol": "ULTRACEMCO.NS",
+      "side": "buy",
+      "qty": "1",
+      "price": "11824.1823",
+      "fee": "6.4204836921708",
+      "venue": "local_paper",
+      "ts": "2026-12-28T18:06:59.030692+00:00"
+    },
+    {
+      "id": "031e3256-5b79-4b72-bd64-4121f99b015a",
+      "order_id": "09214439-832c-4ff4-a6ed-78b60dc6f009",
+      "symbol": "TCS.NS",
+      "side": "buy",
+      "qty": "19",
+      "price": "2492.64924",
+      "fee": "25.71647276773776",
+      "venue": "local_paper",
+      "ts": "2026-12-28T18:06:59.042918+00:00"
     }
   ],
   "equity_history": [
@@ -6177,7 +6235,15 @@
     [
       "2026-12-28T12:59:28.953349+00:00",
       "1018053.7723123041"
+    ],
+    [
+      "2026-12-28T18:06:59.036664+00:00",
+      "1018046.1695286119"
+    ],
+    [
+      "2026-12-28T18:06:59.048648+00:00",
+      "1018015.7174958441"
     ]
   ],
-  "updated_at": "2026-12-28T12:59:28.953365+00:00"
+  "updated_at": "2026-12-28T18:06:59.048673+00:00"
 }
