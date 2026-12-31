@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "157337.6520947799492049",
+  "cash": "102002.6851192034328559",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -11,11 +11,12 @@
     "LT.NS": "17",
     "BANKBEES.NS": "125",
     "HCLTECH.NS": "32",
-    "M&M.NS": "16",
-    "MARUTI.NS": "4",
+    "M&M.NS": "13",
     "BHARTIARTL.NS": "32",
-    "TCS.NS": "19",
-    "ITC.NS": "178"
+    "TCS.NS": "15",
+    "ULTRACEMCO.NS": "6",
+    "SUNPHARMA.NS": "27",
+    "DRREDDY.NS": "40"
   },
   "avg_costs": {
     "KOTAKBANK.NS": "406.0406",
@@ -27,12 +28,13 @@
     "BANKBEES.NS": "653.945388",
     "HCLTECH.NS": "1426.236359375",
     "M&M.NS": "3459.84595",
-    "MARUTI.NS": "13329.582825",
     "BHARTIARTL.NS": "1940.194",
     "TCS.NS": "2492.64924",
-    "ITC.NS": "293.12931000000003"
+    "ULTRACEMCO.NS": "11591.159",
+    "SUNPHARMA.NS": "2136.2136",
+    "DRREDDY.NS": "1314.93148"
   },
-  "realized_pnl": "-42747.29183958849827299999998",
+  "realized_pnl": "-44009.13871081174156299999998",
   "orders": [
     {
       "id": "f9b13b26-a3c5-40fa-b007-a165ddc745c6",
@@ -2498,6 +2500,125 @@
       "fee": "13.629102813413999",
       "reject_reason": null,
       "created_at": "2026-12-30T11:45:19.741730+00:00"
+    },
+    {
+      "id": "cd48d517-20b0-4f06-83a0-84416f5a5715",
+      "client_order_id": "sm-027e22d362ee",
+      "strategy": "daemon",
+      "symbol": "ULTRACEMCO.NS",
+      "side": "buy",
+      "qty": "6",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "6",
+      "avg_fill_price": "11591.159",
+      "fee": "36.744096118184004",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.129034+00:00"
+    },
+    {
+      "id": "582e4c05-5265-4827-aab0-927fd720057b",
+      "client_order_id": "sm-24fcbafa9fb4",
+      "strategy": "daemon",
+      "symbol": "M&M.NS",
+      "side": "sell",
+      "qty": "3",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "3",
+      "avg_fill_price": "3479.95197",
+      "fee": "14.542677523206361",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.136628+00:00"
+    },
+    {
+      "id": "20c726e5-c0ea-432d-a725-dabb38996fed",
+      "client_order_id": "sm-c36003af75e1",
+      "strategy": "daemon",
+      "symbol": "ITC.NS",
+      "side": "sell",
+      "qty": "178",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "178",
+      "avg_fill_price": "296.27037",
+      "fee": "73.46121237847655",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.143517+00:00"
+    },
+    {
+      "id": "afc32a57-4769-44f2-9f7c-95470afded01",
+      "client_order_id": "sm-8de40e9d9f06",
+      "strategy": "daemon",
+      "symbol": "TCS.NS",
+      "side": "sell",
+      "qty": "4",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "4",
+      "avg_fill_price": "2518.64811",
+      "fee": "14.033866970550239",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.150012+00:00"
+    },
+    {
+      "id": "ec46e29a-0e96-4a56-9b1f-c223a5a81e11",
+      "client_order_id": "sm-2a9432a0ab5b",
+      "strategy": "daemon",
+      "symbol": "MARUTI.NS",
+      "side": "sell",
+      "qty": "4",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "4",
+      "avg_fill_price": "12876.7122",
+      "fee": "71.7488343510048",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.156122+00:00"
+    },
+    {
+      "id": "c0caf466-bb64-4b6a-b65f-eb58578d6b84",
+      "client_order_id": "sm-a92a6129f867",
+      "strategy": "daemon",
+      "symbol": "SUNPHARMA.NS",
+      "side": "buy",
+      "qty": "27",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "27",
+      "avg_fill_price": "2136.2136",
+      "fee": "31.318796878531195",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.162085+00:00"
+    },
+    {
+      "id": "c7ae69e6-812f-4fea-b8ea-4260e5ae8d60",
+      "client_order_id": "sm-ecf1895f2b1a",
+      "strategy": "daemon",
+      "symbol": "DRREDDY.NS",
+      "side": "buy",
+      "qty": "40",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "40",
+      "avg_fill_price": "1314.93148",
+      "fee": "28.5601013565632",
+      "reject_reason": null,
+      "created_at": "2026-12-31T12:07:23.168210+00:00"
     }
   ],
   "fills": [
@@ -4095,6 +4216,83 @@
       "fee": "13.629102813413999",
       "venue": "local_paper",
       "ts": "2026-12-30T11:45:19.742637+00:00"
+    },
+    {
+      "id": "720be785-deb1-49b4-8ada-fb6f89d5904c",
+      "order_id": "cd48d517-20b0-4f06-83a0-84416f5a5715",
+      "symbol": "ULTRACEMCO.NS",
+      "side": "buy",
+      "qty": "6",
+      "price": "11591.159",
+      "fee": "36.744096118184004",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.129978+00:00"
+    },
+    {
+      "id": "7be01fb2-215f-4166-b5b2-afec1c7a914f",
+      "order_id": "582e4c05-5265-4827-aab0-927fd720057b",
+      "symbol": "M&M.NS",
+      "side": "sell",
+      "qty": "3",
+      "price": "3479.95197",
+      "fee": "14.542677523206361",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.137199+00:00"
+    },
+    {
+      "id": "3167d127-b7c8-4719-a0f8-a4558a8e5acd",
+      "order_id": "20c726e5-c0ea-432d-a725-dabb38996fed",
+      "symbol": "ITC.NS",
+      "side": "sell",
+      "qty": "178",
+      "price": "296.27037",
+      "fee": "73.46121237847655",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.143954+00:00"
+    },
+    {
+      "id": "d07e6bf7-b484-498a-93a4-100009ec2eb7",
+      "order_id": "afc32a57-4769-44f2-9f7c-95470afded01",
+      "symbol": "TCS.NS",
+      "side": "sell",
+      "qty": "4",
+      "price": "2518.64811",
+      "fee": "14.033866970550239",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.150540+00:00"
+    },
+    {
+      "id": "a32ae683-4a4e-4636-8cfc-17558e816839",
+      "order_id": "ec46e29a-0e96-4a56-9b1f-c223a5a81e11",
+      "symbol": "MARUTI.NS",
+      "side": "sell",
+      "qty": "4",
+      "price": "12876.7122",
+      "fee": "71.7488343510048",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.156674+00:00"
+    },
+    {
+      "id": "4491288c-8a76-4cc8-b6f1-2cb73ed113af",
+      "order_id": "c0caf466-bb64-4b6a-b65f-eb58578d6b84",
+      "symbol": "SUNPHARMA.NS",
+      "side": "buy",
+      "qty": "27",
+      "price": "2136.2136",
+      "fee": "31.318796878531195",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.162679+00:00"
+    },
+    {
+      "id": "b17df37d-4c3b-4ae1-afc4-bd39bdc84ff5",
+      "order_id": "c7ae69e6-812f-4fea-b8ea-4260e5ae8d60",
+      "symbol": "DRREDDY.NS",
+      "side": "buy",
+      "qty": "40",
+      "price": "1314.93148",
+      "fee": "28.5601013565632",
+      "venue": "local_paper",
+      "ts": "2026-12-31T12:07:23.168830+00:00"
     }
   ],
   "equity_history": [
@@ -6457,39 +6655,35 @@
     [
       "2026-12-31T08:40:38.480496+00:00",
       "1013525.2506055221304549"
-    ]
-  ],
-  "updated_at": "2026-12-30T11:45:19.750727+00:00",
-  "last_prices": {
-    "ASIANPAINT.NS": 2457.89990234375,
-    "BAJAJFINSV.NS": 1805.300048828125,
-    "BAJFINANCE.NS": 1091.800048828125,
-    "BANKBEES.NS": 648.4299926757812,
-    "BHARTIARTL.NS": 1950.300048828125,
-    "DRREDDY.NS": 1314.9000244140625,
-    "HCLTECH.NS": 1422.4000244140625,
-    "ICICIBANK.NS": 1619.9000244140625,
-    "ITC.NS": 295.04998779296875,
-    "KOTAKBANK.NS": 516.0999755859375,
-    "LT.NS": 4174.2998046875,
-    "M&M.NS": 3435.5,
-    "MARUTI.NS": 12867.0,
-    "NIFTYBEES.NS": 287.19000244140625,
-    "TCS.NS": 2502.5,
-    "ULTRACEMCO.NS": 11530.0
-  },
-  "benchmark_symbol": "^NSEI",
-  "benchmark_history": [
-    [
-      "2026-12-30T18:21:30.859871+00:00",
-      "25078.6504"
     ],
     [
-      "2026-12-31T08:40:38.480496+00:00",
-      "25153.1992"
+      "2026-12-31T12:07:23.133371+00:00",
+      "1019029.2539986618"
+    ],
+    [
+      "2026-12-31T12:07:23.140801+00:00",
+      "1019013.6672311386"
+    ],
+    [
+      "2026-12-31T12:07:23.147218+00:00",
+      "1018934.9318787601"
+    ],
+    [
+      "2026-12-31T12:07:23.153636+00:00",
+      "1018919.8904517895"
+    ],
+    [
+      "2026-12-31T12:07:23.159553+00:00",
+      "1018842.9904174386"
+    ],
+    [
+      "2026-12-31T12:07:23.165667+00:00",
+      "1018805.90442056"
+    ],
+    [
+      "2026-12-31T12:07:23.172035+00:00",
+      "1018772.0851192034"
     ]
   ],
-  "mark_to_market_equity": 1013525.2506055221,
-  "currency": "INR",
-  "snapshot_at": "2026-12-31T08:40:38.480496+00:00"
+  "updated_at": "2026-12-31T12:07:23.172055+00:00"
 }
