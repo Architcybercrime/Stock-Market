@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cash": "102002.6851192034328559",
+  "cash": "159669.4681661852316759",
   "initial_capital": "1000000.00",
   "positions": {
     "KOTAKBANK.NS": "168",
@@ -15,7 +15,6 @@
     "BHARTIARTL.NS": "32",
     "TCS.NS": "15",
     "ULTRACEMCO.NS": "6",
-    "SUNPHARMA.NS": "27",
     "DRREDDY.NS": "40"
   },
   "avg_costs": {
@@ -31,10 +30,9 @@
     "BHARTIARTL.NS": "1940.194",
     "TCS.NS": "2492.64924",
     "ULTRACEMCO.NS": "11591.159",
-    "SUNPHARMA.NS": "2136.2136",
     "DRREDDY.NS": "1314.93148"
   },
-  "realized_pnl": "-44009.13871081174156299999998",
+  "realized_pnl": "-44020.12286382994274299999998",
   "orders": [
     {
       "id": "f9b13b26-a3c5-40fa-b007-a165ddc745c6",
@@ -2619,6 +2617,23 @@
       "fee": "28.5601013565632",
       "reject_reason": null,
       "created_at": "2026-12-31T12:07:23.168210+00:00"
+    },
+    {
+      "id": "547f768d-5220-4c16-946c-06204374e794",
+      "client_order_id": "sm-fa472bf11935",
+      "strategy": "daemon",
+      "symbol": "SUNPHARMA.NS",
+      "side": "sell",
+      "qty": "27",
+      "type": "market",
+      "limit_price": null,
+      "tif": "DAY",
+      "status": "filled",
+      "filled_qty": "27",
+      "avg_fill_price": "2138.7861",
+      "fee": "80.44165301820118",
+      "reject_reason": null,
+      "created_at": "2027-01-01T12:30:18.342045+00:00"
     }
   ],
   "fills": [
@@ -4293,6 +4308,17 @@
       "fee": "28.5601013565632",
       "venue": "local_paper",
       "ts": "2026-12-31T12:07:23.168830+00:00"
+    },
+    {
+      "id": "37d674b5-a49a-41e6-8c0d-eb6d9ca6d07d",
+      "order_id": "547f768d-5220-4c16-946c-06204374e794",
+      "symbol": "SUNPHARMA.NS",
+      "side": "sell",
+      "qty": "27",
+      "price": "2138.7861",
+      "fee": "80.44165301820118",
+      "venue": "local_paper",
+      "ts": "2027-01-01T12:30:18.342890+00:00"
     }
   ],
   "equity_history": [
@@ -6691,40 +6717,11 @@
     [
       "2027-01-01T08:57:08.640918+00:00",
       "1017791.3851314104578559"
-    ]
-  ],
-  "updated_at": "2026-12-31T12:07:23.172055+00:00",
-  "last_prices": {
-    "ASIANPAINT.NS": 2452.89990234375,
-    "BAJAJFINSV.NS": 1812.5,
-    "BAJFINANCE.NS": 1101.0,
-    "BANKBEES.NS": 651.2000122070312,
-    "BHARTIARTL.NS": 1971.199951171875,
-    "DRREDDY.NS": 1313.199951171875,
-    "HCLTECH.NS": 1418.0,
-    "ICICIBANK.NS": 1630.9000244140625,
-    "ITC.NS": 298.6499938964844,
-    "KOTAKBANK.NS": 518.0999755859375,
-    "LT.NS": 4209.2001953125,
-    "M&M.NS": 3478.199951171875,
-    "MARUTI.NS": 13024.0,
-    "NIFTYBEES.NS": 289.0,
-    "SUNPHARMA.NS": 2141.300048828125,
-    "TCS.NS": 2491.300048828125,
-    "ULTRACEMCO.NS": 11571.0
-  },
-  "benchmark_symbol": "^NSEI",
-  "benchmark_history": [
-    [
-      "2026-12-31T18:34:30.132425+00:00",
-      "25078.6504"
     ],
     [
-      "2027-01-01T08:57:08.640918+00:00",
-      "25279.0996"
+      "2027-01-01T12:30:18.348784+00:00",
+      "1016885.7181661852"
     ]
   ],
-  "mark_to_market_equity": 1017791.3851314104,
-  "currency": "INR",
-  "snapshot_at": "2027-01-01T08:57:08.640918+00:00"
+  "updated_at": "2027-01-01T12:30:18.348808+00:00"
 }
